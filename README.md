@@ -10,4 +10,4 @@ Unzip the dataset into `data/raw/`, then:
     python run.py && python experiment.py && python report.py
     streamlit run app.py
 
-Dashboard link: ADD AFTER DEPLOYING
+Dashboard link: https://zippto-night-owl-976bnuhsjudjvcn5drjwpm.streamlit.app/
